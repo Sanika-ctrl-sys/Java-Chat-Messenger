@@ -14,28 +14,28 @@ It allows a client and server to communicate with each other through text messag
 - TCP/IP Networking
 
 ## Project Files
-- `ChatClientX.java` – Client-side application.
-- `ChatServerX.java` – Server-side application.
+- `ChatClient.java` – Client-side application.
+- `ChatServer.java` – Server-side application.
 
 ## How to Run
 
 **Step 1:** Compile both Java files.
 
 ```bash
-javac ChatServerX.java
-javac ChatClientX.java
+javac ChatServer.java
+javac ChatClient.java
 ```
 
 **Step 2:** Open the first terminal and start the server.
 
 ```bash
-java ChatServerX
+java ChatServer
 ```
 
 **Step 3:** Open another terminal and start the client.
 
 ```bash
-java ChatClientX
+java ChatClient
 ```
 
 **Step 4:** Start exchanging messages.
@@ -49,4 +49,4 @@ Type `end` on the client side to end the conversation.
 - Console-based interface.
 
 ## Author
-Your Name
+SANIKA PANDIT
